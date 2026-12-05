@@ -15,7 +15,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 - **Scope**: Configuration, customization, and harness engineering *within the surface area that stock coding agents already provide* (settings, hooks, skills, slash commands, MCP servers, agent definitions, rules, memory, status lines, keybindings, IDE integrations)
 - **Not in scope (yet)**: Building your own agent loop, training your own model, custom routing/orchestration code that lives outside what coding agents offer. Those belong to future difficulty-tier siblings (see "Sibling Tiers" below)
 - **Audience**: Anyone learning to set up an AI coding workspace — primarily AI Society members, but broadly applicable to anyone touching coding agents
-- **Architecture**: This is a **short-path canonical entity** (experimental pattern). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Society breadcrumb** in the deep school hierarchy at `.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md`, marking this entity as a conceptual sub-feature of AI Society.
+- **Architecture**: This is a **short-path canonical entity** (experimental pattern). Canonical content lives at this shallow path; any navigation markers elsewhere point here and are read-only.
 
 ## Triggers
 
@@ -24,7 +24,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 | User mentions "AI workspace example", "harness configuration teaching", "how to set up Claude Code / Codex / Cursor / Gemini CLI" — or asks how to teach someone coding-agent harness configuration | Load this 0AGNOSTIC.md |
 | User asks for a worked example of a specific coding agent's customization surface (settings.json, hooks, skills, MCP, etc.) | Load this 0AGNOSTIC.md, then check `.0agnostic/01_knowledge/examples/` for an existing worked example before authoring a new one |
 | User wants to add a new worked example or catalog entry | Load this 0AGNOSTIC.md + check `.0agnostic/01_knowledge/examples/` to avoid duplication |
-| User wants to spin up an intermediate / advanced sibling tier | Load this 0AGNOSTIC.md (read "Sibling Tiers" above) + the short-path canonical pattern doc at `.0agnostic/01_knowledge/entity_lifecycle/short_path_launchpad_breadcrumb_patterns.md` (root repo) |
+| User wants to spin up an intermediate / advanced sibling tier | Load this 0AGNOSTIC.md (read "Sibling Tiers" above) + the short-path canonical note in `.claude/rules/short-path-canonical.md` |
 | Resuming work / new session | Load `.0agnostic/05_handoff_documents/` for latest handoff, then `.0agnostic/04_episodic_memory/` |
 | **New user / student asks "what should I do?" or "where do I start?"** | Read the "Start Here — for new users / students" section at the top of this file. It is the authoritative answer. Walk them through the 4 steps + ask them which coding agent and which customization surface they're trying to learn. |
 | Working in a specific stage / moving from one stage to the next | Read the corresponding `layer_1_group/layer_1_99_stages/stage_1_NN_*/README.md`. Stages are the workflow scaffold — use them to organize work, but stages can be empty if not in use. |
@@ -33,7 +33,6 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 | Direction | Path |
 |-----------|------|
-| Conceptual grandparent | School L1 → Academic Societies L2 → AI Society (the deep-tree breadcrumb chain) |
 | Future siblings (planned, not yet built) | `short_ai_workspace_example_intermediate`, `short_ai_workspace_example_advanced` (will sit at `layer_1/layer_1_projects/`) |
 
 ## Current Status
@@ -48,7 +47,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 *This is the source of truth for the AI Workspace Example entity. Tool-specific files (CLAUDE.md, GEMINI.md, AGENTS.md) are generated from this.*
 
-*Architecture note: this entity uses the **short-path canonical** experimental pattern. Edits go HERE, at the shallow path. The deep-tree breadcrumb (nested inside the AI Society breadcrumb) is a navigation marker, not a source.*
+*Architecture note: this entity uses the **short-path canonical** experimental pattern. Edits go HERE, at the shallow path. Any navigation markers elsewhere are read-only, not a source.*
 
 ---
 *Auto-generated from 0AGNOSTIC.md via agnostic-sync.sh*
