@@ -17,7 +17,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 - **Scope**: Configuration, customization, and harness engineering *within the surface area that stock coding agents already provide* (settings, hooks, skills, slash commands, MCP servers, agent definitions, rules, memory, status lines, keybindings, IDE integrations)
 - **Not in scope (yet)**: Building your own agent loop, training your own model, custom routing/orchestration code that lives outside what coding agents offer. Those belong to future difficulty-tier siblings (see "Sibling Tiers" below)
 - **Audience**: Anyone learning to set up an AI coding workspace — primarily AI Society members, but broadly applicable to anyone touching coding agents
-- **Architecture**: This is a **short-path canonical entity** (experimental pattern, sibling of `short_ai_society` / `short_sandbox_program`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Society breadcrumb** in the deep school hierarchy at `.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md`, marking this entity as a conceptual sub-feature of AI Society.
+- **Architecture**: This is a **short-path canonical entity** (experimental pattern). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Society breadcrumb** in the deep school hierarchy at `.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md`, marking this entity as a conceptual sub-feature of AI Society.
 
 ## Triggers
 
@@ -35,8 +35,6 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 | Direction | Path |
 |-----------|------|
-| Conceptual parent (canonical) | `layer_1/layer_1_projects/short_ai_society/` (UUID `c2e6b731-cd7e-449c-9712-eff7f4e27c88`) |
-| Deep-tree breadcrumb (where this entity appears in the school hierarchy, nested under AI Society's breadcrumb) | `layer_1/layer_1_projects/layer_1_project_school/.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md` (lives in the school submodule) |
 | Conceptual grandparent | School L1 → Academic Societies L2 → AI Society (the deep-tree breadcrumb chain) |
 | Future siblings (planned, not yet built) | `short_ai_workspace_example_intermediate`, `short_ai_workspace_example_advanced` (will sit at `layer_1/layer_1_projects/`) |
 

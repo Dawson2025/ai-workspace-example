@@ -17,7 +17,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 - **Scope**: Configuration, customization, and harness engineering *within the surface area that stock coding agents already provide* (settings, hooks, skills, slash commands, MCP servers, agent definitions, rules, memory, status lines, keybindings, IDE integrations)
 - **Not in scope (yet)**: Building your own agent loop, training your own model, custom routing/orchestration code that lives outside what coding agents offer. Those belong to future difficulty-tier siblings (see "Sibling Tiers" below)
 - **Audience**: Anyone learning to set up an AI coding workspace — primarily AI Society members, but broadly applicable to anyone touching coding agents
-- **Architecture**: This is a **short-path canonical entity** (experimental pattern, sibling of `short_ai_society` / `short_sandbox_program`). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Society breadcrumb** in the deep school hierarchy at `.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md`, marking this entity as a conceptual sub-feature of AI Society.
+- **Architecture**: This is a **short-path canonical entity** (experimental pattern). Canonical content lives at this shallow path; a navigation breadcrumb lives nested **inside the AI Society breadcrumb** in the deep school hierarchy at `.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md`, marking this entity as a conceptual sub-feature of AI Society.
 
 ## Triggers
 
@@ -35,8 +35,6 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 | Direction | Path |
 |-----------|------|
-| Conceptual parent (canonical) | `layer_1/layer_1_projects/short_ai_society/` (UUID `c2e6b731-cd7e-449c-9712-eff7f4e27c88`) |
-| Deep-tree breadcrumb (where this entity appears in the school hierarchy, nested under AI Society's breadcrumb) | `layer_1/layer_1_projects/layer_1_project_school/.../layer_3_subx2_project_ai_society_breadcrumb/layer_4/layer_4_subx3_features/layer_4_subx3_feature_ai_workspace_example_breadcrumb/breadcrumb_0AGNOSTIC.md` (lives in the school submodule) |
 | Conceptual grandparent | School L1 → Academic Societies L2 → AI Society (the deep-tree breadcrumb chain) |
 | Future siblings (planned, not yet built) | `short_ai_workspace_example_intermediate`, `short_ai_workspace_example_advanced` (will sit at `layer_1/layer_1_projects/`) |
 
@@ -44,7 +42,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 **Just created (2026-05-07)**. No worked examples yet. The entity exists as a placeholder for future teaching artifacts on coding-agent harness configuration. First content priorities (suggestion, not committed):
 
-1. A worked example using **this very repo's own setup** (the `0_layer_universal` workspace with `.0agnostic/`, agnostic-sync, hierarchical triggers) as the reference example for what a non-trivial Claude Code workspace looks like — meta but useful
+1. A worked example using **this very repo's own setup** (a layer-stage workspace with `.0agnostic/`, agnostic-sync and hierarchical triggers) as the reference example for what a non-trivial Claude Code workspace looks like — meta but useful
 2. Per-agent reference notes for Claude Code, Codex, Cursor, Gemini CLI — what each agent's customization surface actually contains, with links to official docs
 3. A "you don't need to build your own agent" framing doc that explicitly enumerates what stock coding agents already give you, so learners know where the line is between configuration (this tier) and harness engineering (later tiers)
 
@@ -52,7 +50,7 @@ You are an agent at the **AI Workspace Example** entity — a teaching artifact 
 
 *This is the source of truth for the AI Workspace Example entity. Tool-specific files (CLAUDE.md, GEMINI.md, AGENTS.md) are generated from this.*
 
-*Architecture note: this entity uses the **short-path canonical** experimental pattern (sibling of `short_ai_society` / `short_sandbox_program`). Edits go HERE, at the shallow path. The deep-tree breadcrumb (nested inside the AI Society breadcrumb) is a navigation marker, not a source.*
+*Architecture note: this entity uses the **short-path canonical** experimental pattern. Edits go HERE, at the shallow path. The deep-tree breadcrumb (nested inside the AI Society breadcrumb) is a navigation marker, not a source.*
 
 ## Cursor Agent CLI
 
